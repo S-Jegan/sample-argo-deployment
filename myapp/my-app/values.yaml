@@ -4,7 +4,7 @@ replicaCount: 1
 image:
   repository: my-app
   pullPolicy: IfNotPresent
-  tag: "1.0.5"
+  tag: "1.0.6"
 service:
   type: NodePort
   port: 80
@@ -19,11 +19,11 @@ autoscaling:
 
 resources:
   requests:
-    memory: "512Mi"
-    cpu: "250m"
+    cpu: 250m
+    memory: 512Mi
   limits:
-    memory: "1Gi"
     cpu: "1"
+    memory: 1Gi
 
 livenessProbe:
   httpGet:
@@ -48,6 +48,7 @@ serviceAccount:
   automount: false
   annotations: {}
   name: ""
+
 
 
 
