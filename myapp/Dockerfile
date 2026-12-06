@@ -8,7 +8,7 @@ FROM eclipse-temurin:17-jre
 WORKDIR /app
 
 # Copy the jar file from the host to the container
-COPY build/libs/myapp-0.0.1-SNAPSHOT.jar app.jar
+COPY build/app.jar app.jar
 
 # Expose the port your application will run on
 EXPOSE 8082

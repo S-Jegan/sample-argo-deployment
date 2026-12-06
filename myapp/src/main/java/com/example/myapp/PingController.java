@@ -15,8 +15,7 @@ public class PingController {
 
     @GetMapping("/status")
     public String getStatus(){
-        Collections.synchronizedCollection(new HashSet<>());
-        ObjectOutputStream os = null;
+        System.out.println("Test Log");
         return "Success";
     }
 }
